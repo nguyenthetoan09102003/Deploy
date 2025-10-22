@@ -2,7 +2,7 @@ require('dotenv').config();
 const express = require('express');
 const mongoose = require('mongoose');
 const bodyParser = require('body-parser');
-const formRoutes = require('./routes/formRoutes');
+const formRoutes = require('./Routes/formRoutes');
 
 const app = express();
 
